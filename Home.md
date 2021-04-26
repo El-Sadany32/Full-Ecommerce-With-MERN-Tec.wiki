@@ -6,7 +6,7 @@ user can filter all products .
 user can sort products by newest ,oldest ,bestsels ,price high to low or low to high.
 user can view product and all products which depend on this product.
 
-[html5,css3,es6,react,express,nodejs ,mongodb ,jsonwebtoken]
+[html5,css3,es6,react,express,nodejs ,mongodb ,jsonwebtoken,bcrypt]
 
 
 
