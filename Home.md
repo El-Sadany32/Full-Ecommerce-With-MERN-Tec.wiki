@@ -1,4 +1,4 @@
-this is a Full Ecommerce Website  With Admin to add products and all details.
+this is a Full Ecommerce Website  With Dashboard for Admin to add products and eiding the  details about products
 
 
 
